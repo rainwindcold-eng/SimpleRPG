@@ -1,0 +1,16 @@
+C:\Users\Kon\SimpleRPG\bin\Debug\net11.0\SimpleRPG.exe
+C:\Users\Kon\SimpleRPG\bin\Debug\net11.0\SimpleRPG.deps.json
+C:\Users\Kon\SimpleRPG\bin\Debug\net11.0\SimpleRPG.runtimeconfig.json
+C:\Users\Kon\SimpleRPG\bin\Debug\net11.0\SimpleRPG.runtimeconfig.dev.json
+C:\Users\Kon\SimpleRPG\bin\Debug\net11.0\SimpleRPG.dll
+C:\Users\Kon\SimpleRPG\bin\Debug\net11.0\SimpleRPG.pdb
+C:\Users\Kon\SimpleRPG\obj\Debug\net11.0\SimpleRPG.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kon\SimpleRPG\obj\Debug\net11.0\SimpleRPG.AssemblyInfoInputs.cache
+C:\Users\Kon\SimpleRPG\obj\Debug\net11.0\SimpleRPG.AssemblyInfo.cs
+C:\Users\Kon\SimpleRPG\obj\Debug\net11.0\SimpleRPG.csproj.CoreCompileInputs.cache
+C:\Users\Kon\SimpleRPG\obj\Debug\net11.0\SimpleRPG.dll
+C:\Users\Kon\SimpleRPG\obj\Debug\net11.0\refint\SimpleRPG.dll
+C:\Users\Kon\SimpleRPG\obj\Debug\net11.0\SimpleRPG.pdb
+C:\Users\Kon\SimpleRPG\obj\Debug\net11.0\SimpleRPG.genruntimeconfig.cache
+C:\Users\Kon\SimpleRPG\obj\Debug\net11.0\ref\SimpleRPG.dll
+C:\Users\Kon\SimpleRPG\obj\Debug\net11.0\SimpleRPG.csproj.Up2Date
